@@ -1,0 +1,12 @@
+{
+  "note": "Chosen by scripts/tune.py on 208 ADEL calibration slides.",
+  "thresholds": {
+    "visible": 0.118,
+    "moderate": 0.338,
+    "strong": 0.713,
+    "complete": 0.742,
+    "touched": 0.154,
+    "percent": 10.0,
+    "trace": 1.0
+  }
+}

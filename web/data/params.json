@@ -1,0 +1,19 @@
+{
+ "thresholds": {
+  "visible": 0.118,
+  "moderate": 0.338,
+  "strong": 0.713,
+  "complete": 0.742,
+  "touched": 0.154,
+  "percent": 10.0,
+  "trace": 1.0
+ },
+ "trust": [
+  "On 210 test slides from Kazakhstan the program gave the laboratory's category 79% of the time and was within one step 97% of the time. Weighted kappa 0.88 (95% interval 0.83 to 0.92).",
+  "The faint end moves most. With stain 10% lighter or darker, 4.5 of 100 cases cross one of the two lines around ultralow, against 1.9 for the two lines around 2+.",
+  "The line between 0 (null) and 0+ (ultralow) also depends on what counts as noise. If stain in up to 0.5% of cells is ignored, 32 of 75 such cases are null. If up to 5% is ignored, 71 of 77 are.",
+  "No public label separates 0 from 0+, so nobody can say from these data which of those answers is right.",
+  "The program does not know which cells are tumor. Cases 10 to 12 show what goes wrong: small tumor islands in a lot of normal tissue, stain inside the cell instead of on its edge, and torn or folded tissue.",
+  "A second collection, from Malaysia, gave a higher kappa of 0.95 on 1665 image patches. Its makers had removed patches whose color did not match their class, so that number flatters the program."
+ ]
+}

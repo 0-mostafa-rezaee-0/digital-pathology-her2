@@ -1,0 +1,86 @@
+[
+ {
+  "id": "HER2_066",
+  "name": 1,
+  "label": "0",
+  "call": "0",
+  "first": false
+ },
+ {
+  "id": "HER2_040",
+  "name": 2,
+  "label": "0",
+  "call": "0+",
+  "first": false
+ },
+ {
+  "id": "HER2_031",
+  "name": 3,
+  "label": "0",
+  "call": "0+",
+  "first": false
+ },
+ {
+  "id": "HER2_220",
+  "name": 4,
+  "label": "1+",
+  "call": "1+",
+  "first": false
+ },
+ {
+  "id": "HER2_136",
+  "name": 5,
+  "label": "1+",
+  "call": "1+",
+  "first": true
+ },
+ {
+  "id": "HER2_010",
+  "name": 6,
+  "label": "2+",
+  "call": "2+",
+  "first": false
+ },
+ {
+  "id": "HER2_082",
+  "name": 7,
+  "label": "2+",
+  "call": "2+",
+  "first": false
+ },
+ {
+  "id": "HER2_050",
+  "name": 8,
+  "label": "3+",
+  "call": "3+",
+  "first": false
+ },
+ {
+  "id": "HER2_364",
+  "name": 9,
+  "label": "3+",
+  "call": "3+",
+  "first": false
+ },
+ {
+  "id": "HER2_259",
+  "name": 10,
+  "label": "3+",
+  "call": "0+",
+  "first": false
+ },
+ {
+  "id": "HER2_336",
+  "name": 11,
+  "label": "3+",
+  "call": "2+",
+  "first": false
+ },
+ {
+  "id": "HER2_282",
+  "name": 12,
+  "label": "0",
+  "call": "2+",
+  "first": false
+ }
+]
